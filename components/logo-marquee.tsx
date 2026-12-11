@@ -6,7 +6,7 @@ import { Children, useEffect, useRef, type CSSProperties, type ReactNode } from 
 // never shows. Each copy is at least as wide as the row, so a short list still fills it.
 const css = `
 .sen-mq { display: grid; gap: var(--sen-mq-gap); overflow: hidden; -webkit-mask-image: var(--sen-mq-mask); mask-image: var(--sen-mq-mask); }
-.sen-mq-row { display: flex; gap: var(--sen-mq-gap); }
+.sen-mq-row { display: flex; gap: var(--sen-mq-gap); min-width: 0; }
 .sen-mq-list { display: flex; flex-shrink: 0; align-items: center; justify-content: space-around; gap: var(--sen-mq-gap); min-width: 100%; margin: 0; padding: 0; list-style: none; animation: sen-mq-go var(--sen-mq-dur, 30s) linear infinite; }
 .sen-mq-row[data-back] .sen-mq-list { animation-direction: reverse; }
 .sen-mq-item { display: flex; align-items: center; flex-shrink: 0; opacity: var(--sen-mq-dim); transition: opacity .25s, filter .25s; }
