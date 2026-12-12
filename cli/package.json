@@ -26,7 +26,7 @@
     "mcp",
     "model-context-protocol"
   ],
-  "homepage": "https://senui.app/docs/mcp",
+  "homepage": "https://senui.app/docs#mcp",
   "author": "Nguyễn Văn Rin",
   "publishConfig": {
     "access": "public"
