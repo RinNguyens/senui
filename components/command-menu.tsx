@@ -110,8 +110,8 @@ export type CommandMenuProps = {
   empty?: ReactNode
   /** What a screen reader calls the menu. */
   label?: string
-  /** Show the keys at the bottom. */
-  footer?: boolean
+  /** Show the keys at the bottom. Pass three words to say them in another language: ["move", "open", "close"]. */
+  footer?: boolean | readonly [move: string, open: string, close: string]
   /** Accent: the bar on the active row and the tint behind matched letters. */
   color?: string
   /** Multiplies the speed of the open and close. */
@@ -121,6 +121,7 @@ export type CommandMenuProps = {
 }
 
 export function CommandMenu({ items, open, defaultOpen = false, onOpenChange, onSelect, hotkey = "k", inline = false, placeholder = "Search or jump to…", empty = "Nothing found.", label = "Command menu", footer = true, color = "#e0a526", speed = 1, className, style }: CommandMenuProps) {
+  const words = Array.isArray(footer) ? footer : ["move", "open", "close"]
   const [own, setOwn] = useState(defaultOpen)
   const shown = inline || (open ?? own)
   const [query, setQuery] = useState("")
@@ -217,7 +218,7 @@ export function CommandMenu({ items, open, defaultOpen = false, onOpenChange, on
       <div role="status" className="sen-cmdk-empty">{n ? "" : empty}</div>
       {footer && (
         <div className="sen-cmdk-foot" aria-hidden="true">
-          <span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>↵</kbd> open</span>{!inline && <span><kbd>esc</kbd> close</span>}
+          <span><kbd>↑</kbd><kbd>↓</kbd> {words[0]}</span><span><kbd>↵</kbd> {words[1]}</span>{!inline && <span><kbd>esc</kbd> {words[2]}</span>}
         </div>
       )}
     </Shell>
