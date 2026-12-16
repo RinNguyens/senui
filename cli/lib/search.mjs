@@ -31,7 +31,7 @@ const ALSO = {
   map: ["globe", "travel"], travel: ["map", "trip"], scroll: ["scrolling"],
   icon: ["illustration"], illustration: ["drawing"], minh: ["illustration"], hoa: ["flower", "illustration"],
 }
-const CAT_WORDS = { text: "text", motion: "motion", background: "background", component: "component", block: "block", micro: "micro", illustration: "illustration", "3d": "3d" }
+const CAT_WORDS = { text: "text", motion: "motion", background: "background", component: "component", agent: "agent ai", block: "block", micro: "micro", illustration: "illustration", "3d": "3d" }
 
 /** The words of one bit, by field, ready to score. Built once per bit. */
 function indexOf(bit) {

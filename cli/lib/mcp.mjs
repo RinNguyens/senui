@@ -13,9 +13,9 @@ import { HOMEPAGE, SenError, VERSION, addBits, describe, getItem, lineOf, loadCa
 import { findBit, nearIds, search } from "./search.mjs"
 
 const PROTOCOLS = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"]
-const KINDS = ["text", "motion", "background", "component", "block", "micro", "illustration", "3d"]
+const KINDS = ["text", "motion", "background", "component", "agent", "block", "micro", "illustration", "3d"]
 
-const INSTRUCTIONS = `SenUI (${HOMEPAGE}) is a library of animated React components called bits: backgrounds, text effects, motion, UI components, page blocks, micro-interactions, illustrations and 3D scenes, many drawn from Vietnamese culture. Each bit is one self-contained file that needs only React (a few also need motion or three) and no Tailwind.
+const INSTRUCTIONS = `SenUI (${HOMEPAGE}) is a library of animated React components called bits: backgrounds, text effects, motion, UI components, AI agent screens, page blocks, micro-interactions, illustrations and 3D scenes, many drawn from Vietnamese culture. Each bit is one self-contained file that needs only React (a few also need motion or three) and no Tailwind.
 How to use these tools:
 1. search_components with what the page needs, in plain words ("soft background for a hero", "number that counts up", "nền Tết"). Narrow with kind or tier.
 2. get_component on the best one or two to read the props before writing code.

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // bits: search the SenUI index that ships with this skill, and print the install command.
-//   node bits.mjs find <words…> [--cat text|motion|background|component|micro|block|3d|illustration]
+//   node bits.mjs find <words…> [--cat text|motion|background|component|agent|micro|block|3d|illustration]
 //                               [--free | --pro] [--tag cursor|scroll|ai|shader|canvas|sound] [--limit 12]
 //   node bits.mjs show <id…>      one bit in full
 //   node bits.mjs add <id…>       the commands that install them (it prints, it does not run them)

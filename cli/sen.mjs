@@ -32,7 +32,7 @@ Run with npx @senui/cli <command>, or sen <command> once installed (npm i -g @se
   --js | --ts              force JavaScript or TypeScript (default: TypeScript when tsconfig.json exists)
   --force                  overwrite files that are already there
   --no-install             do not install motion or three; print the command instead
-  --kind <kind>            search and list: only text, motion, background, component, block, micro, illustration or 3d
+  --kind <kind>            search and list: only text, motion, background, component, agent, block, micro, illustration or 3d
   --free | --pro           search and list: only free or only Pro components
   --source                 info: print the source file too
   --registry <url|path>    another registry (default: https://senui.app/r, or SEN_REGISTRY)
@@ -85,7 +85,7 @@ async function add(ids, o) {
   if (r.failed.length) process.exitCode = 1
 }
 
-const KINDS = ["text", "motion", "background", "component", "block", "micro", "illustration", "3d"]
+const KINDS = ["text", "motion", "background", "component", "agent", "block", "micro", "illustration", "3d"]
 function checkKind(kind) {
   if (kind && !KINDS.includes(kind)) throw new SenError(`--kind is one of ${KINDS.join(", ")}.`)
 }

@@ -19,7 +19,7 @@ npx @senui/cli login                           # keep a SenUI Pro token, so Pro 
 | `--js`, `--ts` | JavaScript or TypeScript. Default: TypeScript when `tsconfig.json` exists |
 | `--force` | Replace files already there |
 | `--no-install` | Print the `motion`/`three` install command instead of running it |
-| `--kind <kind>` | `search` and `list`: text, motion, background, component, block, micro, illustration or 3d |
+| `--kind <kind>` | `search` and `list`: text, motion, background, component, agent, block, micro, illustration or 3d |
 | `--free`, `--pro` | `search` and `list`: only free or only Pro bits |
 | `--source` | `info`: print the source file too |
 | `--registry <url or folder>` | Another registry. Default `https://senui.app/r`, or `SEN_REGISTRY` |

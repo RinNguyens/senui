@@ -19,7 +19,8 @@ node <skill>/scripts/bits.mjs show number-flow                  # one entry in f
 ```
 
 Groups: `text`, `motion` (entrances, scroll, marquees), `background`, `component`, `micro`
-(controls and feedback), `illustration`, and, Pro only, `block` and `3d`. Tags: `cursor`, `scroll`,
+(controls and feedback), `illustration`, and, Pro only, `agent` (screens for AI agent products: threads,
+approvals, plans, replays), `block` and `3d`. Tags: `cursor`, `scroll`,
 `ai`, `shader`, `canvas`, `sound`, `dots`, `travel`.
 
 Search by the job, in plain words, and try two or three phrasings. Many bits keep a name from
